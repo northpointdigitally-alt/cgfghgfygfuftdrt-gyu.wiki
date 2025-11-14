@@ -1,4 +1,4 @@
-# West Australian Lantern Shark#
+# West Australian Lantern Shark #
 The West Australian lantern shark is a deep-sea shark species belonging to the family Etmopteridae. It is believed to inhabit offshore continental slope waters near Western Australia. Although related to other lantern sharks, the species remains poorly studied due to limited observations and the difficulty of accessing its deep habitat.
 
 The species is placed within the genus Etmopterus. Its precise classification has been the subject of ongoing research, as only a small number of specimens have been recorded.
