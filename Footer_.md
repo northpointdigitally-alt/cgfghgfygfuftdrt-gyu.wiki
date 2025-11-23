@@ -41,3 +41,7 @@ Common name: Black Lantern Shark
 Known for its intense bioluminescence patterns and deep distribution ranging to depths exceeding 1000 meters.
 
 This page is part of the Marine Species Knowledge Base project. Content is for educational display only.
+
+
+
+ (C) ALTINGSYE CORPORATION ALL RIGHTS RESERVED.
